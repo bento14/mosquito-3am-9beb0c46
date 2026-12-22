@@ -1,60 +1,61 @@
-# Candidates — The Mosquito That Found You at 3 A.M.
+# Mosquito 3 A.M. one-liner — candidates and gate
 
-Gate: one line, at most 100 characters, mosquito's voice, naming
-the time, the place in the room, and the bite spot. Judge order:
-on-subject, originality, specificity, laugh, voice; shorter often
-wins. Method: copywriter (write 15-25, winners hide late, cut
-ruthlessly) + eval-frameworks (criterion-sliced head-to-head).
+Method: copywriter (write 20, winners hide in 15-25; clarity over
+cleverness; 5-pass edit, cut hard) + eval-frameworks (score sliced by
+the judge's criteria in order, never aggregate-only; head-to-head the
+finalists; track the pick per criterion).
 
-1. 3:07 a.m., your left ear was my runway, your ankle the buffet — thanks for sleeping so still.
-2. Room dark, 3 a.m., I found your exposed elbow by the pillow and drank like rent was due.
-3. You swatted at 3:12 by the nightstand; I bit your knuckle anyway. Five stars, would haunt again.
-4. 3 a.m. behind your bedroom curtain, I waited, then chose the soft spot behind your knee.
-5. Your fan missed me at 3:03; your forehead, glowing by the charger light, did not.
-6. I circled your bed at 3 a.m., rejected your arm, and picked your earlobe like a sommelier.
-7. 3:21 a.m., corner of your mattress: your big toe stuck out of the blanket. Room service.
-8. You hid under the sheet at 3 a.m.; your left heel stayed out like it owed me money.
-9. By your bedroom door at 3:09, I heard you snore, then bit your shoulder through the gap.
-10. 3 a.m., your cheek on the pillow's edge — I kissed it, drank, and left you scratching till dawn.
-11. The AC vent gave me cover at 3:15; your exposed wrist on the blanket gave me dinner.
-12. You rolled over at 3 a.m. by the window; your calf presented itself. I don't refuse gifts.
-13. 3:33 a.m., in the dark by your desk, I found your ankle. Your slap found only air.
-14. I waited by your wardrobe till 3 a.m., then bit the one toe your blanket forgot.
-15. Your ear buzzed at 3:05 near the headboard — that was me, reading the menu on your neck.
-16. 3 a.m., no witnesses by your pillow: I drank from your forearm and framed the cat.
-17. You dreamed at 3:18 by the fan; I bit your temple, very gently, like a tiny burglar.
-18. Behind your bedside lamp at 3 a.m., I rehearsed, then bit your thumb like a tiny vampire.
-19. 3:44 a.m., your foot escaped the blanket at the bed's edge — I signed the guestbook in blood.
-20. I found you at 3 a.m. between pillow and wall; your shoulder was warm, open, and unguarded.
-21. Your room, 3:27 a.m.: I skipped your swatting hand and chose your Achilles. Chef's kiss.
-22. At 3 a.m. your neck by the pillow smelled like a bakery; I took one bite and tipped in itch.
+Judge criteria, most important first:
+1. Mosquito's own line, names time + place in room + bite spot, one line.
+2. Originality: premise belongs to this mosquito, this night only.
+3. Specificity: concrete clock reading, room detail, bite spot.
+4. Laugh: surprise / turn / sharp voice.
+5. Voice: smug, caught, or unbothered mosquito, in the moment.
 
-## Head-to-head (sliced by judge criteria)
+## Candidates (all <= 100 chars, mosquito voice)
 
-- On-subject: all name time + room place + bite spot except 8
-  (place is only "under the sheet", weak) and 2 (place thin).
-- Originality: 19 (guestbook signed in blood), 16 (framed the
-  cat), 6 (sommelier earlobe), 22 (tipped in itch) lead; 4, 9,
-  13, 20 are template nights and drop out.
-- Specificity: 19 (3:44, blanket at bed's edge, foot), 3 (3:12,
-  nightstand, knuckle), 21 (3:27, Achilles) lead; 16's bare
-  "3 a.m." and pillow lose points here.
-- Laugh: 19's guestbook turn, 16's cat frame, 8's heel debt.
-- Voice: 19 and 16 are smug and unbothered; 6 is clever but
-  writerly, 22 explains its own joke.
+1. 3:07 a.m. by the nightstand lamp, I bit your wrist and called it breakfast in bed.
+2. 3:12 a.m. above the rumpled duvet, I bit your elbow; five stars, would return.
+3. 3:19 a.m. near the open window, I bit your cheek and blamed the breeze.
+4. 3:23 a.m. on the pillow's warm edge, I bit your ear and left a tip.
+5. 3:31 a.m. beside the ticking clock, I bit your ankle; rent paid in full.
+6. 3:36 a.m. under the ceiling fan, I bit your calf and renewed my lease.
+7. 3:44 a.m. at the bed's far corner, I bit your toe and signed the register.
+8. 3:48 a.m. by the humming charger light, I bit your thumb; room service.
+9. 3:52 a.m. on your pillow's cold side, I bit your earlobe and extended my stay.
+10. 3:57 a.m. where the sheet gave up, I bit your knee and took the deposit.
+11. 3:05 a.m. past the mosquito net's torn seam, I bit your shoulder; nice door.
+12. 3:14 a.m. along the headboard shadow, I bit your neck and left no forwarding address.
+13. 3:27 a.m. by the glass of water, I bit your forearm; the minibar was closed.
+14. 3:33 a.m. on the mattress edge, I bit your heel and checked out late.
+15. 3:41 a.m., ankle dangling off the mattress by the fan: I bit it, five stars, would stay again.
+16. 3:17 a.m. by the buzzing night-light, I bit your shoulder mole; rent's due, tenant.
+17. 3:26 a.m., calf escaped past the blanket near the fan, I bit it and renewed my lease.
+18. 3:39 a.m. beside the alarm clock you snoozed twice, I bit your wrist; I didn't.
+19. 3:46 a.m. on the cold tile side of the bed, I bit your ankle and asked for late checkout.
+20. 3:58 a.m. under the poster peeling off the wall, I bit your ear; the art deserved it.
 
-Final: 19 vs 16. 16 laughs, but its time is generic and the cat
-could frame any night. 19 is pinned to one clock reading, one
-escaped foot, one blanket edge, and the guestbook twist belongs
-only to this mosquito. Winner: 19, pending the editing pass.
+## Criterion-sliced gate (finalists)
 
-## Second editing pass (thinking_revised)
+- #15: time 3:41 exact; place mattress edge by the fan; bite dangling
+  ankle; premise = hotel guest review, belongs to this night's ankle;
+  turn lands last ("would stay again"); voice smug reviewer.
+- #18: snooze turn is sharp, but bite wrist + alarm clock is a
+  template pairing; place is the clock, weaker room geography.
+- #9: cold side of pillow is specific, earlobe precise; "extended my
+  stay" is a softer turn than a five-star review.
+- #11: torn net seam is original, shoulder bite plain; "nice door"
+  explains the joke instead of landing it.
+- #17: lease premise repeats #6; calf/blanket/fan stacks three details
+  and the turn arrives tired.
 
-Draft 19 implied the bite instead of naming it — a criterion-1
-risk. Variants tested: "signed it in blood" (84, bite still
-implicit), "left foot ... guestbook-style" (91, weaker turn),
-"left foot ... bit it and signed the guestbook" (99, specific
-but near the cap and slower). Final (94 chars): "3:44 a.m., your
-foot escaped the blanket at the bed's edge; I bit it and signed
-the guestbook." Time, room place, and bite spot all explicit;
-the guestbook twist survives; "in blood" cut as redundant.
+Head-to-head: #15 beats #18 on specificity (dangling ankle + mattress +
+fan vs wrist + clock) and originality; beats #9 on laugh (review voice
+vs stay extension); beats #11/#17 on voice and turn.
+
+5-pass edit on #15: structure ok (scene, bite, verdict); cut "your"
+before ankle (dangling already implies it); clarity: colon separates
+scene from confession; voice read-aloud: smug; power: verdict last.
+
+Final line (94 chars):
+3:41 a.m., ankle dangling off the mattress by the fan: I bit it, five stars, would stay again.
