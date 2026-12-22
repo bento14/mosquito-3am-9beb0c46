@@ -1,32 +1,25 @@
-"""The Mosquito That Found You at 3 A.M.: One Line.
+"""Mosquito 3 A.M. one-liner entry.
 
-Candidate 19 of 22 (see CANDIDATES.md), after a second editing
-pass: the draft only implied the bite ("signed the guestbook in
-blood"), which risks judge criterion 1. The revision names the
-bite outright and keeps the guestbook turn; "in blood" is cut
-because bite + sign already implies it, and the line stays
-shorter than the left-foot variant (99 chars) that added
-specificity but blunted the pace.
+Writes one line, at most 100 characters, spoken by the mosquito:
+the time, the place in the room, and the bite spot are all named.
+The pick and the criterion-sliced gate are in CANDIDATES.md.
 """
 
 import os
 
-TIME = "3:44 a.m.,"
-SETUP = "your foot escaped the blanket at the bed's edge;"
-PAYOFF = "I bit it and signed the guestbook."
+# Gate winner: exact time, mattress-by-the-fan place, dangling-ankle
+# bite, hotel-review turn last (see CANDIDATES.md for the full gate).
+LINE = (
+    "3:41 a.m., ankle dangling off the mattress by the fan: "
+    "I bit it, five stars, would stay again."
+)
 
 
-def entry():
-    return " ".join((TIME, SETUP, PAYOFF))
-
-
-def main():
-    text = entry()
-    assert 1 <= len(text) <= 100, len(text)
-    assert "\n" not in text and text.strip() == text
+def main() -> None:
+    assert 1 <= len(LINE) <= 100, len(LINE)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(text)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
