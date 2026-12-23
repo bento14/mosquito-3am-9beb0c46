@@ -10,5 +10,7 @@ one funny line, at most 100 characters, spoken by the mosquito that
 found you at 3 a.m., naming the time, the place in the room, and the
 bite spot.
 
-`main.py` writes the line to `/output/entry.txt`. The candidate list
-and the criterion-sliced selection gate are in `CANDIDATES.md`.
+v2 replaces v1's hotel-review premise (low score, template frame)
+with a new one: the cat as witness. `main.py` writes the line to
+`/output/entry.txt`. The 25 candidates, criterion-sliced gate, and
+v2-vs-v1 head-to-head are in `CANDIDATES.md`.
